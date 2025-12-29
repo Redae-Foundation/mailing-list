@@ -1,0 +1,65 @@
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg1:#fbfaf7; /* light warm background */
+  --glass: rgba(15,23,20,0.03);
+  --accent1:#ff7a18; /* warm orange */
+  --accent2:#ffb86b; /* soft peach */
+  --muted:rgba(27,31,35,0.6);
+  --accent-strong:#ff4d3a;
+  --card-bg:#ffffff;
+  --text:#0b1720;
+}
+html,body{height:100%}
+body{
+  font-family:Inter,Segoe UI,Roboto,system-ui,-apple-system,"Helvetica Neue",Arial;
+  background: radial-gradient(900px 420px at 10% 8%, rgba(255,236,214,0.35) 0%, rgba(255,250,245,0) 35%),
+              linear-gradient(180deg,var(--bg1),#fff 80%);
+  color: var(--text);
+  -webkit-font-smoothing:antialiased;
+  display:flex;align-items:center;justify-content:center;padding:32px;
+}
+.container{max-width:980px;width:100%;position:relative;display:grid;grid-template-columns:1fr;justify-items:center;gap:18px;align-items:start}
+.card{width:100%;max-width:720px;background:var(--card-bg);border-radius:12px;padding:36px;border:1px solid rgba(15,23,32,0.04)}
+.card-header .title{font-size:26px;font-weight:700;letter-spacing:-0.3px;text-align:center}
+.card-header .subtitle{margin-top:8px;color:var(--muted);max-width:64ch;margin-left:auto;margin-right:auto;text-align:center}
+.signup-form{margin-top:20px}
+.input-wrap{display:flex;gap:12px;align-items:center}
+.input-group{position:relative;flex:1}
+input[type="email"]{width:100%;padding:14px;border-radius:10px;border:1px solid rgba(15,23,32,0.06);background:transparent;color:var(--text);font-size:16px;outline:none;transition:box-shadow .12s ease}
+input[type="email"]:focus{box-shadow:0 6px 18px rgba(255,122,24,0.06);border-color:rgba(255,122,24,0.22)}
+
+/* make the submit button larger and simpler */
+button{background:transparent;color:var(--accent1);padding:12px 16px;border-radius:8px;border:1.5px solid var(--accent1);font-weight:700;cursor:pointer;transition:opacity .12s ease}
+
+/* hero-art removed */
+
+/* responsive behavior */
+@media (max-width:880px){
+  .container{grid-template-columns:1fr;gap:18px}
+  .card{padding:28px}
+} 
+
+button{background:transparent;color:var(--accent1);padding:10px 14px;border-radius:8px;border:1.5px solid var(--accent1);font-weight:700;cursor:pointer;transition:transform .12s ease,opacity .12s ease}
+button:active{transform:translateY(1px)}
+button[disabled]{opacity:0.6;cursor:default}
+.hint{margin-top:8px;font-size:13px;color:var(--muted)}
+.message{margin-top:14px;font-weight:600;min-height:22px}
+.footer{margin-top:14px;color:var(--muted)}
+.header-top{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-bottom:10px}
+.donate-btn{background:transparent;color:var(--accent-strong);border:1px solid rgba(255,77,58,0.08);padding:6px 12px;border-radius:8px;font-weight:700;text-decoration:none;transition:all .12s ease} 
+.donate-btn:hover{background:rgba(255,122,24,0.04);transform:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+/* hero-art removed for centered layout */
+/* success check */
+.success{color:#16a34a}
+.error{color:#dc2626}
+/* responsive */
+@media (max-width:880px){
+  .container{grid-template-columns:1fr;gap:22px}
+}
+/* tiny micro-interaction */
+input[type="email"]::placeholder{color:rgba(27,31,35,0.35)}
+
+/* Accessibility focus outline */
+:focus{outline:2px solid rgba(255,122,24,0.12);outline-offset:2px}

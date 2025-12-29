@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Redae Foundation — Join our mailing list</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <header class="card-header">
+        <div class="header-top">
+          <a class="donate-btn" href="https://www.zeffy.com/en-US/donation-form/donate-to-help-refugees-2" target="_blank" rel="noopener noreferrer">Donate</a>
+        </div>
+        <h1 class="title">Redae Foundation</h1>
+        <p class="subtitle">Join our mailing list to get updates on education, food relief, and community programs in Ethiopia.</p>
+      </header>
+
+      <form id="signup-form" class="signup-form" novalidate>
+        <label for="email" class="sr-only">Email address</label>
+        <div class="input-wrap">
+          <div class="input-group">
+            <input id="email" name="email" type="email" placeholder="you@example.com" required aria-required="true">
+          </div>
+          <button id="submit-btn" type="submit">Join</button>
+        </div>
+        <p class="hint">We’ll never share your email. Donations are tax-deductible through our fiscal sponsor, Hack Club (U.S.).</p>
+      </form>
+
+      <div id="message" role="status" aria-live="polite" class="message"></div>
+
+      <div class="footer">
+        <small>Supported by a passionate, mostly youth team focused on lasting impact.</small>
+      </div>
+    </div>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
